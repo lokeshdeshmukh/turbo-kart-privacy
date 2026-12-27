@@ -78,20 +78,22 @@
       <h1>Privacy Policy for Turbo Kart Kids</h1>
       <p class="meta">
         Developer: Lokesh Deshmukh &bull; Package name: <code>com.toolduck.turbokart.in</code> &bull;
-        Effective date: December 23, 2026
+        Effective date: December 27, 2026
       </p>
 
       <div class="summary">
-        <strong>Kid-Safe Summary:</strong> Turbo Kart Kids is designed for children and families. It
-        does <strong>not</strong> collect, store on external servers, sell, or share any personal
-        information. There are no accounts, no ads, no chat, and no in-app purchases.
+        <strong>Kid-Safe Summary:</strong> Turbo Kart Kids is built for children and families. We do
+        not create user accounts, collect your name/email/location directly, include chat, or offer
+        in-app purchases. Starting with version 1.1.0, the game shows optional
+        <strong>child-directed, non-personalized rewarded video ads</strong> through Google AdMob
+        (after 5 free races, players may choose to watch a short G-rated ad to unlock 5 more races).
       </div>
 
-      <h2>1. Information We Collect</h2>
+      <h2>1. Information We Collect Directly</h2>
       <p>
-        Turbo Kart Kids does not require account registration and does not collect personally
-        identifiable information (such as name, email address, phone number, photos, contacts,
-        microphone audio, advertising ID, or precise location).
+        Turbo Kart Kids does not require registration or login and does not directly collect
+        personally identifiable information (such as your name, email address, phone number, photos,
+        contacts, microphone audio, or precise GPS location).
       </p>
 
       <h2>2. Local On-Device Storage</h2>
@@ -102,44 +104,67 @@
       </p>
       <ul>
         <li>Selected track index and best star ratings per track</li>
-        <li>In-game coins and total stars</li>
-        <li>Unlocked vehicles, roof toppers, and boost/speed/magnet upgrade levels</li>
+        <li>In-game coins, total stars, and remaining free race count</li>
+        <li>Unlocked vehicles and Speed/Turbo/Magnet upgrade levels</li>
         <li>Sound mute preference</li>
       </ul>
       <p>
-        This data never leaves your device and is automatically removed if you clear the app's
-        storage in Android Settings or uninstall the app.
+        This local save data never leaves your device and is automatically removed if you clear the
+        app's storage in Android Settings or uninstall the app.
       </p>
 
-      <h2>3. Advertising, Analytics &amp; In-App Purchases</h2>
+      <h2>3. Advertising (Google AdMob) &amp; Data Processed by Ad SDK</h2>
       <p>
-        Turbo Kart Kids contains <strong>no</strong> third-party advertisements,
-        <strong>no</strong> third-party analytics or crash-reporting SDKs, <strong>no</strong>
-        social or chat features, and <strong>no</strong> real-money in-app purchases. All cars,
-        hats, and upgrades are unlocked solely with free in-game coins earned by racing.
+        Turbo Kart Kids uses the <strong>Google Mobile Ads SDK (Google AdMob)</strong> to display
+        optional rewarded video ads. To comply with COPPA and Google Play's Families Policy, all ad
+        requests in Turbo Kart Kids are strictly configured as:
+      </p>
+      <ul>
+        <li><strong>Child-directed treatment enabled</strong> (<code>tagForChildDirectedTreatment = true</code>)</li>
+        <li><strong>Under age of consent enabled</strong> (<code>tagForUnderAgeOfConsent = true</code>)</li>
+        <li><strong>Non-personalized ads only</strong> (<code>npa = true</code> — no behavioral targeting or interest-based profiling)</li>
+        <li><strong>Maximum ad content rating: G (General)</strong></li>
+      </ul>
+      <p>
+        When loading or displaying a rewarded ad, Google Mobile Ads SDK may automatically transmit
+        limited technical data encrypted in transit (HTTPS/TLS) for ad delivery, frequency capping,
+        aggregated analytics, diagnostics, and fraud prevention:
+      </p>
+      <ul>
+        <li><strong>Approximate location</strong> (derived from IP address, not precise GPS)</li>
+        <li><strong>App activity / interactions</strong> (e.g., app launch, ad views, and taps)</li>
+        <li><strong>App info and performance</strong> (crash logs and diagnostics)</li>
+        <li><strong>Device or other identifiers</strong> (such as App Set ID or platform identifiers used strictly for non-personalized fraud prevention and frequency capping; Advertising ID usage is restricted for child-directed requests)</li>
+      </ul>
+      <p>
+        You can review Google's privacy practices at:
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">https://policies.google.com/privacy</a>
+        and Google's Mobile Ads SDK data disclosures at:
+        <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer" target="_blank">https://developers.google.com/admob/android/privacy/play-data-disclosure</a>.
       </p>
 
-      <h2>4. Permissions</h2>
+      <h2>4. In-App Purchases, Social Features &amp; Permissions</h2>
       <p>
-        Turbo Kart Kids does not request sensitive runtime permissions (Camera, Microphone,
-        Location, Contacts, or Storage). The Android package includes only the default platform
-        <code>INTERNET</code> permission from its application wrapper, though gameplay is offline
-        and sends no personal data over the network.
+        Turbo Kart Kids contains <strong>no</strong> real-money in-app purchases, <strong>no</strong>
+        user-to-user chat, and <strong>no</strong> social accounts. All vehicles and upgrades are
+        unlocked with free in-game coins earned by racing. The app does not request sensitive
+        runtime permissions (Camera, Microphone, Precise Location, Contacts, or Storage). It uses
+        the standard <code>INTERNET</code> permission to load optional rewarded video ads.
       </p>
 
       <h2>5. Children's Privacy (COPPA &amp; Google Play Families)</h2>
       <p>
-        We respect children's privacy. Because Turbo Kart Kids does not collect, use, or disclose
-        any personal information from users of any age, it complies with applicable children's
-        privacy laws including COPPA and Google Play's Families Policy requirements. Parents or
-        guardians can clear all locally saved game progress at any time by clearing app data or
-        uninstalling the app.
+        Turbo Kart Kids is designed for general audiences including children under 13. We use only
+        Google Play–certified ad SDK technology (Google AdMob) configured with child-directed,
+        non-personalized, G-rated settings, and we do not knowingly collect personal contact
+        information from children. Parents or guardians can clear all locally saved progress at any
+        time by clearing app storage or uninstalling the app.
       </p>
 
       <h2>6. Changes to This Policy</h2>
       <p>
-        If future versions introduce any new features that affect data practices, we will update
-        this Privacy Policy and the Google Play Data Safety section before releasing those changes.
+        If future updates change how data or advertising is handled, we will update this Privacy
+        Policy and the corresponding Google Play Data Safety disclosures before publishing.
       </p>
 
       <h2>7. Contact Us</h2>
